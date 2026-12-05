@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Source / design files – not part of the website
+*.pdf
+/*.png
+images/*.png
+images/ueber-mich-2.jpg
